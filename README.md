@@ -24,7 +24,7 @@ Plateforme pour les musées : gestion des matériaux et déchets à la fermeture
 
 ## Prérequis (Windows)
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET SDK 8 ou plus récent](https://dotnet.microsoft.com/download) (le projet cible .NET 8 et tourne aussi sur .NET 9 ou 10)
 - [Node.js 20 ou plus](https://nodejs.org/)
 
 Vérifier : `dotnet --version` et `node -v`.

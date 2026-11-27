@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>ApresRideau.Api</RootNamespace>
+    <!-- Fonctionne aussi sur un PC qui n'a que .NET 9 ou 10 installé -->
+    <RollForward>LatestMajor</RollForward>
   </PropertyGroup>
 
   <ItemGroup>
