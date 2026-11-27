@@ -11,9 +11,17 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 
 if ($OpenFirewall) {
-    if (-not (Get-NetFirewallRule -DisplayName 'Apres-Rideau' -ErrorAction SilentlyContinue)) {
+    $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+    if (-not $isAdmin) {
+        Write-Host "Pare-feu non modifié : ouvrez PowerShell en tant qu'administrateur (clic droit > Exécuter en tant qu'administrateur) pour utiliser -OpenFirewall." -ForegroundColor Yellow
+        Write-Host 'Le site démarre quand même : il fonctionnera sur ce PC, mais peut-être pas encore depuis les autres appareils.' -ForegroundColor Yellow
+    }
+    elseif (-not (Get-NetFirewallRule -DisplayName 'Apres-Rideau' -ErrorAction SilentlyContinue)) {
         New-NetFirewallRule -DisplayName 'Apres-Rideau' -Direction Inbound -Protocol TCP -LocalPort $Port -Action Allow -Profile Private | Out-Null
         Write-Host "Pare-feu : port $Port ouvert sur les réseaux privés." -ForegroundColor Green
+    }
+    else {
+        Write-Host "Pare-feu : la règle Apres-Rideau existe déjà." -ForegroundColor Green
     }
 }
 
