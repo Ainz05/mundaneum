@@ -1,0 +1,53 @@
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;color:#1F2A44;background:#FBF7F0;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+.h{font-family:'Fraunces',Georgia,serif;font-weight:600;margin:0;letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #2B3FA3;outline-offset:2px}
+.card{background:#fff;border:1px solid #E6DDCF;border-radius:16px;box-shadow:0 1px 2px rgba(31,42,68,.06),0 12px 28px -12px rgba(31,42,68,.18)}
+.btn{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #2B3FA3;background:#2B3FA3;color:#fff;font-weight:700}
+.btn:hover{background:#22338a}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn2{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #E6DDCF;background:#fff;font-weight:500}
+.btn2:hover{border-color:#2B3FA3}
+.btnx{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #B94A33;background:#B94A33;color:#fff;font-weight:700}
+.btnx:hover{background:#9c3b27}
+.inp{width:100%;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid #cfc3b1;background:#fff}
+textarea.inp{padding:10px 12px;min-height:90px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#F3ECDF;color:#1F2A44;border:0}
+.opt{min-height:44px;padding:0 12px;border-radius:10px;font-size:13px;font-weight:500;background:#fff}
+.opt:disabled{cursor:not-allowed}
+.lift{transition:transform .15s}.lift:hover{transform:translateY(-2px)}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5A6275;display:block;margin-bottom:6px}
+.muted{color:#5A6275}
+.shell{min-height:100vh;display:flex;flex-direction:column}
+.side{display:none}
+.bottom{display:flex;position:sticky;bottom:0;z-index:20;background:#fff;border-top:1px solid #E6DDCF;justify-content:space-around;padding:4px 0}
+.nv{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:56px;min-height:56px;border:0;background:none;font-size:11px;font-weight:500;color:#5A6275;border-radius:10px}
+.nv.on{color:#2B3FA3;background:#EEF0FB;font-weight:700}
+.sbar{position:sticky;bottom:76px;z-index:15}
+.main{flex:1;min-width:0;padding:16px 16px 24px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.col{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;color:#5A6275;padding:10px 14px}
+.tbl td{padding:10px 14px;border-top:1px solid #E6DDCF}
+.scroll{overflow-x:auto}
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(31,42,68,.55);display:flex;align-items:center;justify-content:center;padding:12px}
+.modal{width:100%;max-height:94vh;overflow:auto;padding:22px;display:flex;flex-direction:column;gap:14px}
+.toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);z-index:80;max-width:92vw;background:#1F2A44;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:0 12px 28px -8px rgba(31,42,68,.5);font-size:14px;font-weight:500}
+.err{background:#FBEAEC;color:#8B2E3C;border-radius:10px;padding:10px 12px;font-size:14px}
+.erptabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.bar{height:8px;border-radius:99px;background:#F3ECDF;overflow:hidden}
+.bar>div{height:100%}
+@media(min-width:860px){
+  .shell{flex-direction:row}
+  .side{display:flex;flex-direction:column;gap:6px;width:248px;flex:none;padding:20px 14px;background:#fff;border-right:1px solid #E6DDCF;min-height:100vh;position:sticky;top:0;align-self:flex-start}
+  .bottom{display:none}
+  .main{padding:28px 36px 48px;max-width:1200px}
+  .sbar{bottom:16px}
+  .snv{flex-direction:row;justify-content:flex-start;gap:12px;font-size:15px;padding:0 12px;width:100%;min-height:48px}
+  .erptabs{display:none}
+  .toast{bottom:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

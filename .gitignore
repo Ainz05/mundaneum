@@ -1,0 +1,15 @@
+# .NET
+server/bin/
+server/obj/
+server/wwwroot/
+*.db
+*.db-shm
+*.db-wal
+# Node
+client/node_modules/
+client/dist/
+# Divers
+.vs/
+.vscode/
+*.user
+.DS_Store
